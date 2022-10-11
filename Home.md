@@ -22,8 +22,8 @@ The logbooks contain a series of practical and theoretical tasks focussed on usi
 
 ## Assessment CW2a ASP.NET Core 6.0 LogBooks
 
-1. [LogBook 1]()   
-2. [LogBook 2]()   
-3. [LogBook 3]()   
-4. [LogBook 4]()
-5. [LogBook 5]()
+1. [LogBook 1](https://github.com/SudathNawagamuwage21/CO550-Web-LogBooks/wiki/LogBook-1)   
+2. [LogBook 2](https://github.com/SudathNawagamuwage21/CO550-Web-LogBooks/wiki/LogBook-2)   
+3. [LogBook 3](https://github.com/SudathNawagamuwage21/CO550-Web-LogBooks/wiki/LogBook-3)   
+4. [LogBook 4](https://github.com/SudathNawagamuwage21/CO550-Web-LogBooks/wiki/LogBook-4)
+5. [LogBook 5](https://github.com/SudathNawagamuwage21/CO550-Web-LogBooks/wiki/LogBook-5)
