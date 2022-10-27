@@ -3,7 +3,7 @@
 ## Question 1 (12 marks) – Explain Git
 1. What is it?
 
-...Git is a version control system used for following changes in computer files. It is generally used for source code management in software development. It allows multiple developers to work together....
+_**Git is a version control system used for following changes in computer files. It is generally used for source code management in software development. It allows multiple developers to work together.**_
 
 2. What is commit, push and pull
 
