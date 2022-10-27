@@ -8,7 +8,7 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+[Git is a version control system used for following changes in computer files. It is generally used for source code management in software development. It allows multiple developers to work together.]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
