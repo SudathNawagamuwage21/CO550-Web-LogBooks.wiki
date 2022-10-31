@@ -29,4 +29,5 @@ Explain the difference between client-side code and server-side code.
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+**_When you want to store some information permanently so that you can access that information later on_**
+**_when you sign up on a site they store your email and password (and other things you filled out in the form like gender ) so that the user can login again.when you take a survey on a website it's info is stored in a database on the server in table form._**
