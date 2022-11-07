@@ -20,7 +20,9 @@ Screenshot your code and working UI where appropriate
 ### Screen Shots
 
 <img src="https://github.com/BNU-CO550-Web-Application/ASP-Razor-Shoes-Sudath/blob/master/ScreenShots/Screenshot1.jpg" width ="800" />
+
 <img scr="https://github.com/BNU-CO550-Web-Application/ASP-Razor-Shoes-Sudath/blob/master/ScreenShots/Screenshot2.jpg" width= "800" />
+
 <img scr="https://github.com/BNU-CO550-Web-Application/ASP-Razor-Shoes-Sudath/blob/master/ScreenShots/Screenshot3.jpg" width= "800" />
 
  
