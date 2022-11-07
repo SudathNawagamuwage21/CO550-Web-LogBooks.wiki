@@ -9,7 +9,7 @@ is entered.
 
 [A link to LogBook 1 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath)
 
-### Screen Shot  
+### Screen Shot : 
 <img src="https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform1.jpg" width="800" />  
  
 <img src ="https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/Inputform2.jpg" width="800" />  
