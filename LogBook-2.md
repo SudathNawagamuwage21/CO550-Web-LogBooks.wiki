@@ -31,7 +31,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+_**A client-side script is a program that is processed within the client browser. These kinds of scripts are small programs which are downloaded, compiled and run by the browser.**_
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
