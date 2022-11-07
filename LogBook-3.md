@@ -15,7 +15,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[A link to LogBook 1 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-Razor-Shoes-Sudath)
+[A link to LogBook 3 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-Razor-Shoes-Sudath)
 
 ### Screen Shots
 
@@ -40,7 +40,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[A link to LogBook 1 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-MVC-Shoes-Sudath/tree/master/ASP-MVC-Shoes)
+[A link to LogBook 3 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-MVC-Shoes-Sudath/tree/master/ASP-MVC-Shoes)
 
 ### Screen Shots
 
@@ -66,8 +66,15 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[A link to LogBook 3 Github Code Here]()
+
+### Screen Shots
+
+<img src="" width ="800" />
+
+<img src="" width= "800" />
+
+<img src="" width= "800" />
 
 ## Task 4 MVC Contoso (10 marks)
 
@@ -85,8 +92,16 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[A link to LogBook 3 Github Code Here]()
+
+### Screen Shots
+
+<img src="" width ="800" />
+
+<img src="" width= "800" />
+
+<img src="" width= "800" />
+
 
 ## Question 5 (1 mark)
 
