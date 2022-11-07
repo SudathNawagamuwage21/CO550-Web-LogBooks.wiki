@@ -7,17 +7,14 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-[LogBook 1 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath)
-    
-![SCREENSHOTS 1](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform1.jpg) 
+[A link to LogBook 1 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath)
 
+### Screen Shot  
+<img src="https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform1.jpg" width="800" />  
  
-![SCREENSHOTS 2](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/Inputform2.jpg) 
+<img src ="https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/Inputform2.jpg" width="800" />  
 
-
-![SCREENSHOTS 3](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform3.jpg) 
-
-
+<img src ="https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform3.jpg" with="800" hight="200" />
 
 ## Task 2 (4 marks)
 
