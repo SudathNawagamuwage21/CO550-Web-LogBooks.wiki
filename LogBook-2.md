@@ -15,7 +15,7 @@ is entered.
 ![SCREENSHOTS 2](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/Inputform2.jpg) 
 
 
-[SCREENSHOTS 3](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform3.jpg) 
+![SCREENSHOTS 3](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform3.jpg) 
 
 
 
