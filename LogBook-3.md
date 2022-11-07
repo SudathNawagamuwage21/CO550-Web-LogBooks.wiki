@@ -40,7 +40,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[A link to LogBook 1 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-MVC-Shoes-Sudath)
+[A link to LogBook 1 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-MVC-Shoes-Sudath/tree/master/ASP-MVC-Shoes)
 
 ### Screen Shots
 
