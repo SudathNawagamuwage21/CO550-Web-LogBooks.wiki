@@ -15,8 +15,13 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[A link to LogBook 1 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-Razor-Shoes-Sudath)
+
+### Screen Shots
+
+<img src="https://github.com/BNU-CO550-Web-Application/ASP-Razor-Shoes-Sudath/blob/master/ScreenShots/Screenshot1.jpg" width ="800" />
+<img scr="https://github.com/BNU-CO550-Web-Application/ASP-Razor-Shoes-Sudath/blob/master/ScreenShots/Screenshot2.jpg" width= "800" />
+<img scr="https://github.com/BNU-CO550-Web-Application/ASP-Razor-Shoes-Sudath/blob/master/ScreenShots/Screenshot3.jpg" width= "800" />
 
  
 ## Task 2 MVC Movies (8 Marks)
