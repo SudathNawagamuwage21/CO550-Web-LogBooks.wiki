@@ -20,9 +20,12 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+[A link to LogBook 1 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-Razor-CurrencyConverter-Sudath)
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+### Screen Shot : 
+<img src="https://github.com/BNU-CO550-Web-Application/ASP-Razor-CurrencyConverter-Sudath/blob/master/RazorCurrencyConverter/ScreenShots/Screenshot1.jpg" width="800" /> 
+
+<img src="https://github.com/BNU-CO550-Web-Application/ASP-Razor-CurrencyConverter-Sudath/blob/master/RazorCurrencyConverter/ScreenShots/Screenshot2.jpg" width="800" /> 
 
 ## Question 3 (2 markS)
 
