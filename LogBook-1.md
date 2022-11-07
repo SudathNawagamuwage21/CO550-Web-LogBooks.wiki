@@ -68,7 +68,7 @@ Explain why it would not be advantageous to build your own user registration and
 
 ## 3. The MVVM design pattern used by Razor Pages
 
-R**_azor Pages is sometimes described as implementing the MVVM (Model, View ViewModel) pattern. It doesn't. The MVVM pattern is applied to applications where the presentation and model share the same layer. It is popular in WPF, mobile application development, and some JavaScript libraries._**
+**_Razor Pages is sometimes described as implementing the MVVM (Model, View ViewModel) pattern. It doesn't. The MVVM pattern is applied to applications where the presentation and model share the same layer. It is popular in WPF, mobile application development, and some JavaScript libraries._**
 
 ## 4. Explain Dependancy Injection
 
