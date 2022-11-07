@@ -14,7 +14,7 @@ is entered.
  
 <img src ="https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/Inputform2.jpg" width="800" />  
 
-<img src ="https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform3.jpg" with="800" hight="200" />
+<img src ="https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform3.jpg" with="800" />
 
 ## Task 2 (4 marks)
 
