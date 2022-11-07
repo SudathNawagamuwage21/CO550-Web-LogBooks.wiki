@@ -7,7 +7,7 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-*[(https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath)]*
+[LogBook 1 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath)
     
 ![SCREENSHOTS 1](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform1.jpg) 
 
@@ -15,7 +15,8 @@ is entered.
 ![SCREENSHOTS 2](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/Inputform2.jpg) 
 
 
-![SCREENSHOTS 3](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform3.jpg) 
+[SCREENSHOTS 3](https://github.com/BNU-CO550-Web-Application/ASP-Razor-InputForm-Sudath/blob/master/Screenshots/InPutform3.jpg) 
+
 
 
 ## Task 2 (4 marks)
