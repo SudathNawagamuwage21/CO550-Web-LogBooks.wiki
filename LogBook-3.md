@@ -100,6 +100,8 @@ Screenshot your code and working UI where appropriate
 
 ### Screen Shots
 
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_MVC_Contoso-Sudath/blob/master/Screen_Shots/StudentLists.jpg" width= "800"/>
+
 <img src="https://github.com/BNU-CO550-Web-Application/ASP_MVC_Contoso-Sudath/blob/master/Screen_Shots/Scapfolding.jpg" width= "800"/>
 
 <img src="https://github.com/BNU-CO550-Web-Application/ASP_MVC_Contoso-Sudath/blob/master/Screen_Shots/Student_Cs.jpg" width= "800"/>
