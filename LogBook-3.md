@@ -134,9 +134,7 @@ In this approach, you need to draw your model first and let workflow to decide t
 - Code First
 It is very popular approach between MVC programmers. It has full control over the code rather than database activity. Using this approach we can do all the database activity from the code. So, we can say manual changes to database have been lost to use this and everything is depended on the code.In this you need to create POCO entities as data model. Code => Databse
 
-(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
-
-[INSERT ANSWER HERE]
+(Reference: https://www.c-sharpcorner.com/blogs/code-first-vs-database-first-vs-model-first-approach1)
 
 ## Question 7 (2 mark): 
 
