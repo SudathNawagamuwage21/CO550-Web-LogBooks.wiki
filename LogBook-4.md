@@ -22,6 +22,10 @@ their enrolled course details on the one page/view
 
 Explain what over posting is and how to protect against it.
 
+Mass assignment, also known as over-posting, is an attack used on websites that involve some sort of model-binding to a request. It is used to set values on the server that a developer did not expect to be set.
+
+The Binding class is used to bind a property of a control with the property of an object. For creating a Binding object, the developer must specify the property of the control, the data source, and the table field to which the given property will be bound.
+
 ## Task 4 (20 marks) – Sort and Filter
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
