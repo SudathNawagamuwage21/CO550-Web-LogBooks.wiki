@@ -100,6 +100,19 @@ Migrations:
 -	Database successfully dropped
 -	Initial migration successfully created
 
+### Screen Shots:
+
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/DataMigration.jpg" width= "800"/>
+
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/DropDatabase1.jpg" width= "800"/>
+
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/InitialCreate.jpg" width= "800"/>
+
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/UpdateDatabase.jpg" width= "800"/>
+
+<img src="" width= "800"/>
+
+
 [Complex Data Models Part 5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/complex-data-model?view=aspnetcore-6.0&tabs=visual-studio)      
 -	Demonstrate the addition of data annotations on the model
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
