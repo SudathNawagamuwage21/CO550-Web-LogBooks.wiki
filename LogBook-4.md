@@ -45,6 +45,8 @@ their enrolled course details on the one page/view
 
 <img src="https://github.com/BNU-CO550-Web-Application/ASP_MVC_Contoso-Sudath/blob/master/Screen_Shots/StudentDelete.jpg" width= "800"/>
 
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_MVC_Contoso-Sudath/blob/master/Screen_Shots/StudentAdd.jpg" width= "800"/>
+
 <img src="" width= "800"/>
 
 
