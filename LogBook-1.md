@@ -26,6 +26,8 @@ _**Git pull means you are fetching the last modified repository.**_
 
 ## 6. What is an Issue
 
+**_An Issue is a note on a repository about something that needs attention. It could be a bug, a feature request, a question or lots of other things.Duplicating an issue is slower for both parties so search through open and closed issues to see if what you’re running into has been addressed already._**
+
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
 **_Minification is the process of minimizing code and markup in your web pages and script files. It’s one of the main methods used to reduce load times and bandwidth usage on websites. Minification dramatically improves site speed and accessibility, directly translating into a better user experience. It’s also beneficial to users accessing your website through a limited data plan and who would like to save on their bandwidth usage while surfing the web._**
