@@ -70,7 +70,7 @@ Provide evidence for the following in the form of screenshots:
 
 [Part 2, MVC Contoso]()
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] ()
+[INSERT LINKT TO YOUR CODE REPOSITORY HERE]()
 
 ### Screen Shots:
 
