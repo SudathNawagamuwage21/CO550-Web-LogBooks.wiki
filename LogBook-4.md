@@ -19,7 +19,7 @@ their enrolled course details on the one page/view
 
 Explain what over posting is and how to protect against it.
 
-## Task 4 (20 marks) – Sort, Filter, Paging and Group
+## Task 4 (20 marks) – Sort and Filter
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
 
@@ -53,5 +53,3 @@ Migrations:
 -	Update existing entities and create all new entities specified in tutorial
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
-
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
