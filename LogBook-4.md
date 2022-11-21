@@ -15,16 +15,15 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 
 ### Screen Shots
 
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/Student_list.jpg" width= "800"/>
 
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/StudentDetails.jpg" width= "800"/>
 
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/StudentEdit.jpg" width= "800"/>
 
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/StudentDelete.jpg" width= "800"/>
 
-<img src="" width= "800"/>
-
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/StudentDelete.jpg" width= "800"/>
 
 <img src="" width= "800"/>
   
