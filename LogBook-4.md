@@ -3,7 +3,10 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+* Scaffolding is a code generation Framework
+* It is developed by Microsoft  to perform CRUD(Create, Retrieve,Update and Delete) operations for us.
+* Scaffolding engine uses Microsoft’s T4 templates to generate basic controllers and views for the models
+* Scaffolding blends with Entity Framework and creates the instance for the mapped entity model and generates code of all CRUD Operations
 
 ## Task 2 (8 marks) – Showing Related Data
 
