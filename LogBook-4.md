@@ -37,13 +37,13 @@ their enrolled course details on the one page/view
 
 ### Screen Shots
 
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_MVC_Contoso-Sudath/blob/master/Screen_Shots/StudentLists.jpg" width= "800"/>
 
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_MVC_Contoso-Sudath/blob/master/Screen_Shots/StudentDetails.jpg" width= "800"/>
 
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_MVC_Contoso-Sudath/blob/master/Screen_Shots/StudentEdit.jpg" width= "800"/>
 
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_MVC_Contoso-Sudath/blob/master/Screen_Shots/StudentDelete.jpg" width= "800"/>
 
 <img src="" width= "800"/>
 
