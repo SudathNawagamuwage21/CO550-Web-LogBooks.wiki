@@ -13,7 +13,7 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 [Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-6.0)   
 [INSERT LINKT TO YOUR CODE REPOSITORY HERE](https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath)
 
-### Screen Shots
+### Screen Shots :
 
 <img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/Student_list.jpg" width= "800"/>
 
@@ -68,7 +68,22 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[Part 2, MVC Contoso]()
+
+[INSERT LINKT TO YOUR CODE REPOSITORY HERE] ()
+
+### Screen Shots:
+
+<img src="" width= "800"/>
+
+<img src="" width= "800"/>
+
+<img src="" width= "800"/>
+
+<img src="" width= "800"/>
+
+<img src="" width= "800"/>
+
 
 ## Task 5 (20 marks) – Tutorial Work
 
