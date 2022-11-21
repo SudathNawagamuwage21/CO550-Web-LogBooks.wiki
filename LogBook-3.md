@@ -66,7 +66,14 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[A link to LogBook 3 Github Code Here]()
+[A link to LogBook 3 Github Code Here](### Screen Shots
+
+<img src="" width ="800" />
+
+<img src="" width= "800" />
+
+<img src="" width= "800" />
+)
 
 ### Screen Shots
 
