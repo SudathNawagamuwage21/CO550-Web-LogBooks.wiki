@@ -70,17 +70,19 @@ Provide evidence for the following in the form of screenshots:
 
 [Part 2, MVC Contoso]()
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE]()
+[INSERT LINKT TO YOUR CODE REPOSITORY HERE](https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath)
 
 ### Screen Shots:
 
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/StudentSorting.jpg" width= "800"/>
 
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/StudentSortingF.jpg" width= "800"/>
 
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/StudentSearching.jpg" width= "800"/>
 
-<img src="" width= "800"/>
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/StudentPaging.jpg" width= "800"/>
+
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/StudentStatistics.jpg" width= "800"/>
 
 <img src="" width= "800"/>
 
