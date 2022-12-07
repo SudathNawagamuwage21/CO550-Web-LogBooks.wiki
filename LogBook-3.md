@@ -140,4 +140,4 @@ It is very popular approach between MVC programmers. It has full control over th
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-**_Razor page are usiing Model First_**
+**_Razor page are useing Model First_**
