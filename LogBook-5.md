@@ -21,7 +21,7 @@ You may use Products the same as those used in your team project.
 7. A Shopping Item Razor Component
 8. Increase/Decrease the quantities of a Shopping Cart Item
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [[INSERT YOUR SCREENSHOTS HERE](https://github.com/BNU-CO550-Web-Application/ShoesOnlineShop-Sudath)]
+[A link to LogBook 5 Github Code Here](https://github.com/BNU-CO550-Web-Application/ShoesOnlineShop-Sudath)]
 
 The products listed must be unique to yourself
 1. Product List Screen Shot
