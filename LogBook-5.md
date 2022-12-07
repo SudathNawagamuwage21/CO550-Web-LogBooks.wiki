@@ -41,6 +41,6 @@ The products listed must be unique to yourself
 
 <img src="https://github.com/BNU-CO550-Web-Application/ShoesOnlineShop-Sudath/blob/master/ScreenShoots/RemoveThe%20Product.jpg" width= "800"/>
 
-<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/StudentDetails.jpg" width= "800"/>
+<img src="" width= "800"/>
 
 
