@@ -10,8 +10,9 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 
 ## Task 2 (8 marks) – Showing Related Data
 
-[Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-6.0)   
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE](https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath)
+[Part 2, Razor Pages Contoso]
+
+[A link to LogBook 4 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath)
 
 ### Screen Shots :
 
@@ -29,12 +30,12 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 
 <img src="" width= "800"/>
   
-[Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-6.0)
+[Part 2, MVC Contoso]
 
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE](https://github.com/BNU-CO550-Web-Application/ASP_MVC_Contoso-Sudath) 
+[A link to LogBook 4 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP_MVC_Contoso-Sudath)
 
 ### Screen Shots
 
@@ -70,9 +71,9 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[Part 2, MVC Contoso]()
+[Part 2, MVC Contoso]
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE](https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath)
+[A link to LogBook 4 Github Code Here](https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath)
 
 ### Screen Shots:
 
