@@ -26,3 +26,21 @@ You may use Products the same as those used in your team project.
 The products listed must be unique to yourself
 1. Product List Screen Shot
 2. Shopping Cart Screen Shot
+
+### Screen Shots :
+
+<img src="https://github.com/BNU-CO550-Web-Application/ShoesOnlineShop-Sudath/blob/master/ScreenShoots/MainPage1.jpg" width= "800"/>
+
+<img src="https://github.com/BNU-CO550-Web-Application/ShoesOnlineShop-Sudath/blob/master/ScreenShoots/MainPage2.jpg" width= "800"/>
+
+<img src="https://github.com/BNU-CO550-Web-Application/ShoesOnlineShop-Sudath/blob/master/ScreenShoots/Add%20Product1.jpg" width= "800"/>
+
+<img src="https://github.com/BNU-CO550-Web-Application/ShoesOnlineShop-Sudath/blob/master/ScreenShoots/IncreaseQuntity.jpg" width= "800"/>
+
+<img src="https://github.com/BNU-CO550-Web-Application/ShoesOnlineShop-Sudath/blob/master/ScreenShoots/DegreaseQuntity.jpg" width= "800"/>
+
+<img src="https://github.com/BNU-CO550-Web-Application/ShoesOnlineShop-Sudath/blob/master/ScreenShoots/RemoveThe%20Product.jpg" width= "800"/>
+
+<img src="https://github.com/BNU-CO550-Web-Application/ASP_RazorContoso-Sudath/blob/master/Screen_Shot/StudentDetails.jpg" width= "800"/>
+
+
