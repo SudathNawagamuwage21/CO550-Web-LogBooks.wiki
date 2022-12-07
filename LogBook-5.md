@@ -4,7 +4,7 @@
  
 Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pages
 
-[INSERT ANSWER HERE]
+[Razor is a templating engine that combines C# with HTML to build dynamic web content. Blazor is a component-based, single-page app framework for building client-side web apps using . NET that works well with all modern browsers via WebAssembly for client-side Blazor.]
 
 ## Task 2 (16 marks) – Blazor Components
 
